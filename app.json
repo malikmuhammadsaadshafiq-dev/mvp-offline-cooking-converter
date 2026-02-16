@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Offline Cooking Converter",
+    "slug": "offline-cooking-converter",
+    "version": "1.0.0",
+    "platforms": ["ios", "android"],
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "splash": {
+      "backgroundColor": "#000000",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
